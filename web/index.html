@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f7f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#17231d" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src https: http://localhost:* http://127.0.0.1:*; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>智账</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/icons.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="model.js"></script>
+  <script defer src="ai-presets.js"></script>
+  <script defer src="ai-connection.js"></script>
+  <script defer src="ai-memory.js"></script>
+  <script defer src="attachments.js"></script>
+  <script defer src="ai.js"></script>
+  <script defer src="chat.js"></script>
+  <script defer src="select-menu.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="侧边栏">
+      <button type="button" class="brand" data-page="chat" aria-label="智账首页">
+        <span class="brand-mark"><i class="icon icon-notebook-pen" aria-hidden="true"></i></span>
+        <span class="brand-name">智账</span>
+      </button>
+      <nav id="side-nav" class="side-nav" aria-label="主导航"></nav>
+      <div class="sidebar-footer">
+        <div class="side-note"><i class="icon icon-shield-check" aria-hidden="true"></i><span>账本保存在本机</span></div>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <button type="button" class="brand mobile-brand" data-page="chat" aria-label="智账首页">
+          <span class="brand-mark"><i class="icon icon-notebook-pen" aria-hidden="true"></i></span>
+          <span class="brand-name">智账</span>
+        </button>
+        <div class="breadcrumb" id="breadcrumb"></div>
+        <div class="top-actions" id="top-actions"></div>
+      </header>
+      <main class="content" id="main"></main>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="主导航"></nav>
+  </div>
+  <dialog class="dialog" id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <input type="file" accept="application/json,.json" id="file-input" hidden>
+  <noscript>请启用 JavaScript 以使用智账。</noscript>
+</body>
+</html>

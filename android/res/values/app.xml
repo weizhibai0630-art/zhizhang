@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">智账</string>
+    <color name="status_background">#FCFDFB</color>
+    <color name="navigation_background">#FCFDFB</color>
+    <color name="content_background">#F5F7F3</color>
+    <color name="icon_background">#1E634F</color>
+
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#237E63</item>
+        <item name="android:windowBackground">@color/content_background</item>
+        <item name="android:statusBarColor">@color/status_background</item>
+        <item name="android:navigationBarColor">@color/navigation_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="status_background">#17231D</color>
+    <color name="navigation_background">#17231D</color>
+    <color name="content_background">#111B17</color>
+
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#81D4AD</item>
+        <item name="android:windowBackground">@color/content_background</item>
+        <item name="android:statusBarColor">@color/status_background</item>
+        <item name="android:navigationBarColor">@color/navigation_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

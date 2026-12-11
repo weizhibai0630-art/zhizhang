@@ -1,0 +1,12 @@
+.codex-attachments/
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pfx
+local.properties
+.gradle/
+build/
+.idea/
+*.iml
